@@ -1,11 +1,3 @@
 $ErrorActionPreference = "Stop"
 Set-Location -Path $PSScriptRoot
-
-$python = "py"
-$args = @("-3.11", "app.py")
-
-Write-Host "Starting class attendance system..."
-Write-Host "Local: http://127.0.0.1:8000"
-Write-Host "LAN:   http://<your-computer-ip>:8000"
-
-& $python @args
+Write-Error "class_worker 已归档并由主平台取代。请运行 E:\moran_project\text_project\scripts\start-platform.ps1"
